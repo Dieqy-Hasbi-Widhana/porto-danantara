@@ -145,4 +145,25 @@ $("tk").innerHTML=tkh+tkh;
 document.querySelectorAll(".tk button").forEach(b=>{const n=b.dataset.n;
   if(n==="__total"){b.onclick=openS;return}
   b.onmouseenter=()=>hl(n);b.onmouseleave=()=>hl(null);b.onclick=()=>openD(n)});
-const IC={full:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>',pv:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+const IC={full:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>',pv:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h5V3M21 8h-5V3M3 16h5v5M21 16h-5v5"/></svg>'};
+const inF=window.self!==window.top;let full=!inF;
+function post(){try{parent.postMessage({type:"danantara-view",mode:full?"full":"preview",height:document.documentElement.scrollHeight},"*")}catch(e){}}
+function apply(){document.documentElement.classList.toggle("pv",!full);$("fs").innerHTML=full?IC.pv+"Pratinjau":IC.full+"Tampilan penuh";post()}
+$("fs").onclick=async()=>{full=!full;apply();
+  try{if(full&&!document.fullscreenElement)await document.documentElement.requestFullscreen();else if(!full&&document.fullscreenElement)await document.exitFullscreen()}catch(e){}};
+document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&full&&inF){full=false;apply()}});
+if(window.ResizeObserver)new ResizeObserver(post).observe(document.body);
+apply();
+/* ulangi animasi gambar donat tiap 5 detik (seperti saat refresh) */
+function replay(){
+  if(hov||$("ov").classList.contains("show")||document.hidden)return;
+  document.querySelectorAll(".arc").forEach((c,i)=>{
+    const len=D[i].v/TOT*C,tr=c.style.transition;
+    c.style.transition="none";c.setAttribute("stroke-dasharray","0 "+C);c.getBoundingClientRect();c.style.transition=tr;
+    setTimeout(()=>c.setAttribute("stroke-dasharray",Math.max(len-3,.5)+" "+C),150+i*110);
+  });
+}
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(replay,5000);
+</script>
+</body>
+</html>
