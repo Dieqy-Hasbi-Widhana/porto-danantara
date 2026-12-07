@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portofolio Investasi Danantara 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#070a14;--glass:rgba(255,255,255,.06);--bd:rgba(255,255,255,.12);--tx:#f2f4fb;--mut:#8e97b2;--pop:#10152a;--g1:rgba(99,102,241,.35);--g2:rgba(20,184,166,.25)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f3f5fb;--glass:rgba(255,255,255,.8);--bd:rgba(20,30,70,.12);--tx:#10152b;--mut:#5d6684;--pop:#fff;--g1:rgba(99,102,241,.2);--g2:rgba(20,184,166,.15)}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--tx);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+background:radial-gradient(900px 500px at 10% -10%,var(--g1),transparent 60%),radial-gradient(800px 500px at 100% 10%,var(--g2),transparent 60%),var(--bg)}
+main{max-width:720px;margin:0 auto;padding:36px 18px 40px;text-align:center}
+h1{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.1;margin:0 0 8px;font-weight:800;letter-spacing:-.03em}
+h1 span{background:linear-gradient(90deg,#818cf8,#2dd4bf);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mut);margin:0 auto 20px;max-width:520px;font-size:.95rem}
+.donut{position:relative;max-width:440px;margin:0 auto}
+.donut svg{width:100%;display:block;overflow:visible}
+.arc{fill:none;cursor:pointer;transition:opacity .25s,stroke-width .25s,filter .25s}
+.ctr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+.ctr small{color:var(--mut);font-size:.78rem}
+.ctr b{font-size:clamp(1.9rem,6vw,2.6rem);font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.ctr span{color:var(--mut);font-size:.82rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:22px 0 14px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;border:1px solid var(--bd);background:var(--glass);color:var(--tx);font:inherit;font-size:.82rem;cursor:pointer;transition:.25s}
+.chip:hover,.chip.on{transform:translateY(-2px);border-color:var(--c)}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.chip.dim{opacity:.35}
+.hint{color:var(--mut);font-size:.8rem;margin:0}
+.link{margin-top:18px;background:none;border:0;color:var(--mut);font:inherit;font-size:.82rem;text-decoration:underline;cursor:pointer}
+.tip{position:fixed;pointer-events:none;z-index:5;padding:8px 12px;border-radius:10px;background:var(--pop);border:1px solid var(--bd);font-size:.8rem;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);opacity:0;transition:opacity .15s;white-space:nowrap}
+/* popup */
+.ov{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(3,5,12,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.ov.show{display:flex;animation:fd .2s}
+.modal{width:100%;max-width:400px;max-height:90vh;overflow:auto;background:var(--pop);border:1px solid var(--bd);border-radius:24px;padding:26px;text-align:left;position:relative;animation:up .3s cubic-bezier(.2,.8,.2,1)}
+.modal::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;border-radius:24px 24px 0 0;background:var(--grad,linear-gradient(90deg,#6366f1,#2dd4bf))}
+.x{position:absolute;top:14px;right:14px;width:32px;height:32px;border-radius:50%;border:1px solid var(--bd);background:var(--glass);color:var(--tx);cursor:pointer;font-size:1rem;line-height:1}
+.modal h2{margin:6px 0 2px;font-size:1.3rem}
+.badge{display:inline-block;font-size:.72rem;padding:3px 10px;border-radius:99px;background:var(--glass);border:1px solid var(--bd);color:var(--mut)}
+.nom{font-size:2.6rem;font-weight:800;letter-spacing:-.03em;margin:14px 0 2px;line-height:1}
+.nom small{font-size:1rem;color:var(--mut);font-weight:500}
+.row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--bd);font-size:.9rem}
+.row span{color:var(--mut)}
+.pb{height:10px;border-radius:99px;background:var(--glass);border:1px solid var(--bd);overflow:hidden;margin:14px 0 4px}
+.pb div{height:100%;width:0;border-radius:99px;background:var(--grad);transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.cap{font-size:.76rem;color:var(--mut)}
+.modal p{font-size:.88rem;color:var(--mut);line-height:1.6}
+.modal p b{color:var(--tx)}
+@keyframes fd{from{opacity:0}}@keyframes up{from{opacity:0;transform:translateY(20px) scale(.97)}}
+</style>
+</head>
+<body>
+<main>
+<h1>Portofolio Investasi <span>Danantara 2026</span></h1>
+<p class="lead">Total ± Rp 60,6 triliun. Ketuk sebuah segmen untuk melihat rinciannya.</p>
+<div class="donut"><svg viewBox="0 0 240 240" id="sv"></svg>
+  <div class="ctr"><small id="c1">Total portofolio</small><b id="c2">Rp 60,6 T</b><span id="c3">DIM · 2026</span></div></div>
+<div class="chips" id="chips"></div>
+<p class="hint">Arahkan kursor untuk sorotan · klik untuk detail</p>
+<button class="link" id="src">Sumber &amp; catatan</button>
+</main>
+<div class="tip" id="tip"></div>
+<div class="ov" id="ov"><div class="modal" id="md" role="dialog" aria-modal="true"></div></div>
+
+<script>
+const D=[
+ {n:"Amerika Serikat",v:24,p:39.6,f:1,a:"#6366f1",b:"#a78bfa"},
+ {n:"Jepang",v:4.61,p:7.6,f:1,a:"#ec4899",b:"#f9a8d4"},
+ {n:"Inggris",v:1.45,p:2.4,f:1,a:"#f59e0b",b:"#fcd34d"},
+ {n:"China",v:1.21,p:2.0,f:1,a:"#ef4444",b:"#fca5a5"},
+ {n:"Negara lain",v:21.33,p:35.2,f:1,a:"#0ea5e9",b:"#67e8f9"},
+ {n:"Indonesia",v:8.06,p:13.3,f:0,a:"#10b981",b:"#6ee7b7"}
+];
+const $=id=>document.getElementById(id),NS="http://www.w3.org/2000/svg";
+const F=x=>x.toLocaleString("id-ID",{minimumFractionDigits:x%1?2:0,maximumFractionDigits:2});
+const R=92,C=2*Math.PI*R,TOT=D.reduce((s,d)=>s+d.v,0),FOR=D.filter(d=>d.f).reduce((s,d)=>s+d.v,0);
+let hov=null;
+function hl(n){
+  hov=n;
+  document.querySelectorAll(".arc").forEach(c=>{const d=D[c.dataset.i],on=n===d.n;
+    c.style.opacity=n&&!on?.25:1;c.setAttribute("stroke-width",on?32:24);
+    c.style.filter=on?"drop-shadow(0 0 10px "+d.a+")":"none"});
+  document.querySelectorAll(".chip").forEach(c=>{c.classList.toggle("on",c.dataset.n===n);c.classList.toggle("dim",!!n&&c.dataset.n!==n)});
+  const d=D.find(x=>x.n===n);
+  $("c1").textContent=d?d.n:"Total portofolio";
+  $("c2").textContent=d?F(d.p)+"%":"Rp 60,6 T";
+  $("c3").textContent=d?"± Rp "+F(d.v)+" T":"DIM · 2026";
+}
+function openD(n){
+  const d=D.find(x=>x.n===n),rank=[...D].sort((a,b)=>b.v-a.v).findIndex(x=>x.n===n)+1;
+  const md=$("md");md.style.setProperty("--grad","linear-gradient(90deg,"+d.a+","+d.b+")");
+  md.innerHTML=`<button class="x" aria-label="Tutup">✕</button><span class="badge">${d.f?"Investasi luar negeri":"Investasi dalam negeri"}</span>
+  <h2>${d.n}</h2><div class="nom">Rp ${F(d.v)} <small>triliun</small></div>
+  <div class="pb"><div id="pf"></div></div><div class="cap">${F(d.p)}% dari total portofolio Rp 60,6 T</div>
+  <div style="margin-top:12px">
+  <div class="row"><span>Peringkat tujuan</span><b>${rank} dari ${D.length}</b></div>
+  <div class="row"><span>Porsi terhadap total</span><b>${F(d.p)}%</b></div>
+  ${d.f?`<div class="row"><span>Porsi di antara investasi luar negeri</span><b>${F(d.v/FOR*100)}%</b></div>`:`<div class="row"><span>Selisih dengan total luar negeri</span><b>Rp ${F(FOR-d.v)} T</b></div>`}
+  </div><p style="margin:12px 0 0">Angka bersifat perkiraan (~) sesuai laporan Danantara.</p>`;
+  show();setTimeout(()=>$("pf").style.width=d.p+"%",60);
+}
+function openS(){
+  const md=$("md");md.style.setProperty("--grad","linear-gradient(90deg,#6366f1,#2dd4bf)");
+  md.innerHTML=`<button class="x" aria-label="Tutup">✕</button><span class="badge">Ringkasan</span><h2>Sumber &amp; catatan</h2>
+  <div class="row"><span>Total portofolio</span><b>Rp 60,6 T</b></div>
+  <div class="row"><span>Luar negeri</span><b>Rp 52,54 T · 86,7%</b></div>
+  <div class="row"><span>Indonesia</span><b>Rp 8,06 T · 13,3%</b></div>
+  <p>Simbol ~ berarti angka perkiraan. Pembulatan membuat total persentase tampak 100,1%.</p>
+  <p><b>Sumber:</b> Laporan Danantara saat Rapat Dengar Pendapat di DPR pada 25 November 2026. Visualisasi ini menyajikan angka sebagaimana dilaporkan.</p>`;
+  show();
+}
+function show(){$("ov").classList.add("show");$("md").querySelector(".x").onclick=hide;$("md").querySelector(".x").focus()}
+function hide(){$("ov").classList.remove("show")}
+$("ov").addEventListener("click",e=>{if(e.target===$("ov"))hide()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")hide()});
+$("src").onclick=openS;
+
+const sv=$("sv");
+sv.innerHTML="<defs>"+D.map((d,i)=>`<linearGradient id="g${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${d.a}"/><stop offset="1" stop-color="${d.b}"/></linearGradient>`).join("")+"</defs>";
+let off=0;
+D.forEach((d,i)=>{
+  const len=d.v/TOT*C,c=document.createElementNS(NS,"circle");
+  c.setAttribute("cx",120);c.setAttribute("cy",120);c.setAttribute("r",R);c.setAttribute("stroke","url(#g"+i+")");
+  c.setAttribute("stroke-width",24);c.setAttribute("transform","rotate(-90 120 120)");c.setAttribute("class","arc");
+  c.setAttribute("stroke-dashoffset",-off);c.setAttribute("stroke-dasharray","0 "+C);c.dataset.i=i;
+  c.style.transition="stroke-dasharray .9s cubic-bezier(.2,.8,.2,1),opacity .25s,stroke-width .25s,filter .25s";
+  c.addEventListener("mouseenter",()=>hl(d.n));
+  c.addEventListener("mousemove",e=>{const t=$("tip");t.style.opacity=1;t.style.left=e.clientX+14+"px";t.style.top=e.clientY+14+"px";t.textContent=d.n+" · Rp "+F(d.v)+" T · "+F(d.p)+"%"});
+  c.addEventListener("mouseleave",()=>{hl(null);$("tip").style.opacity=0});
+  c.addEventListener("click",()=>openD(d.n));
+  sv.appendChild(c);off+=len;
+  setTimeout(()=>c.setAttribute("stroke-dasharray",Math.max(len-3,.5)+" "+C),150+i*110);
+});
+$("chips").innerHTML=D.map(d=>`<button class="chip" data-n="${d.n}" style="--c:${d.a}"><i></i>${d.n} · ${F(d.p)}%</button>`).join("");
+document.querySelectorAll(".chip").forEach(b=>{const n=b.dataset.n;
+  b.onmouseenter=()=>hl(n);b.onmouseleave=()=>hl(null);b.onclick=()=>openD(n)});
+</script>
+</body>
+</html>
